@@ -1,7 +1,6 @@
 # The Milky Way's Rotation Curve, measured from Gaia
 
-[![View the notebook](https://img.shields.io/badge/read%20it-GitHub%20Pages-1f6feb)](https://OWNER.github.io/REPO/)
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/OWNER/REPO/blob/main/Rotation.ipynb)
+
 [![nbviewer](https://img.shields.io/badge/render-nbviewer-f37726)](https://nbviewer.org/github/OWNER/REPO/blob/main/runs/2026-09-17_Rotation.ipynb)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
