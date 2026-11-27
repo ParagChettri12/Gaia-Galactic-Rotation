@@ -1,7 +1,7 @@
 # The Milky Way's Rotation Curve, measured from Gaia
 
 
-[![nbviewer](https://img.shields.io/badge/render-nbviewer-f37726)](https://nbviewer.org/github/OWNER/REPO/blob/main/runs/2026-09-17_Rotation.ipynb)
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 **Parag Chettri and Santiago Berumen**
